@@ -236,6 +236,12 @@ See [acceptance/README.md](acceptance/README.md) for writing tests and the avail
 
 The project is licensed under the MIT license.
 
+## Credits
+
+<img alt="Deutsches Zentrum für Luft- und Raumfahrt" src="https://github.com/kitconcept/volto-infobox-block/raw/main/dlr.svg" width="230px" />
+
+The development of this add-on has been kindly sponsored by the [German Aerospace Center (DLR)](https://dlr.de).
+
 ## Credits and acknowledgements 🙏
 
 Generated using [Cookieplone (2.0.2)](https://github.com/plone/cookieplone) and [cookieplone-templates (cccf30f)](https://github.com/plone/cookieplone-templates/commit/cccf30f64531530f662d9b8fb326ea1eb465b380) on 2026-10-26 16:38:13.012944. A special thanks to all contributors and supporters!
